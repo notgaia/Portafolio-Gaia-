@@ -1,8 +1,207 @@
-body {
-    background-color: turquoise;
+
+
+
+/* Fuentes */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap");
+
+/* Colores */
+:root {
+    --lila: #B8A1D9;
+    --rosa: #F3DDE8;
+    --rosa-malva: #C88FA5;
+    --fondo: #FAF7FB;
+    --texto: #34313A;
+    --blanco: #FFFFFF;
+    --borde: #E5D9ED;
 }
 
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    color: var(--texto);
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    color: #8D75B5;
+    font-size: 1.5rem;
+}
+
+/* Encabezado */
 header {
-    background-color: teal;
-    color: white;
+    max-width: 960px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    background-color: var(--blanco);
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid var(--borde);
+}
+
+/* Menú de navegación */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--rosa-malva);
+}
+
+/* Contenido principal */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: var(--blanco);
+    border-radius: 15px;
+    border: 1px solid var(--borde);
+}
+
+/* Secciones y artículos */
+section, article {
+    margin-bottom: 30px;
+}
+
+article {
+    padding: 20px;
+    background-color: var(--fondo);
+    border-radius: 15px;
+    border: 1px solid var(--borde);
+}
+
+/* Párrafos */
+p {
+    margin-bottom: 15px;
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Enlaces */
+a {
+    color: #8D75B5;
+}
+
+a:hover {
+    color: var(--rosa-malva);
+}
+
+/* Botones */
+button {
+    background-color: var(--rosa-malva);
+    color: var(--blanco);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #A8758C;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: var(--rosa);
+    color: var(--texto);
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid var(--borde);
+    text-align: left;
+}
+
+/* Listas */
+ul, ol {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+/* Formularios */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid var(--lila);
+    border-color: var(--lila);
+}
+
+/* Pie de página */
+footer {
+    max-width: 960px;
+    margin: 25px auto 0;
+    padding: 20px;
+    text-align: center;
+    color: var(--texto);
+    background-color: var(--rosa);
+    border-radius: 15px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header, main {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
 }
