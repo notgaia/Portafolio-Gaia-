@@ -1,10 +1,17 @@
 
 
 
-/* Fuentes */
+/* ========================================
+   FUENTES
+======================================== */
+
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap");
 
-/* Colores */
+
+/* ========================================
+   COLORES
+======================================== */
+
 :root {
     --lila: #B8A1D9;
     --rosa: #F3DDE8;
@@ -15,7 +22,11 @@
     --borde: #E5D9ED;
 }
 
-/* Estilos generales */
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -30,10 +41,10 @@ body {
     padding: 20px;
 }
 
-/* Títulos */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: "Poppins", sans-serif;
-    color: var(--texto);
     margin-bottom: 15px;
 }
 
@@ -46,18 +57,36 @@ h2 {
     font-size: 1.5rem;
 }
 
-/* Encabezado */
+p {
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+
+/* ========================================
+   ENCABEZADO Y NAVEGACIÓN
+======================================== */
+
 header {
     max-width: 960px;
     margin: 0 auto 25px;
     padding: 25px;
-    background-color: var(--blanco);
+    background-color: #FFF0F5;
+    border: 1px solid var(--borde);
     border-radius: 15px;
     text-align: center;
-    border: 1px solid var(--borde);
 }
 
-/* Menú de navegación */
+header h1 {
+    color: #9D8189;
+    margin-bottom: 20px;
+}
+
 nav {
     display: flex;
     justify-content: center;
@@ -67,51 +96,47 @@ nav {
 }
 
 nav a {
+    color: #6D5961;
     text-decoration: none;
-    color: var(--texto);
     font-weight: 600;
     transition: color 0.3s;
 }
 
 nav a:hover {
-    color: var(--rosa-malva);
+    color: #DD2D4A;
 }
 
-/* Contenido principal */
+
+/* ========================================
+   CONTENIDO PRINCIPAL
+======================================== */
+
 main {
     max-width: 960px;
     margin: 0 auto;
     padding: 30px;
     background-color: var(--blanco);
-    border-radius: 15px;
     border: 1px solid var(--borde);
+    border-radius: 15px;
 }
 
-/* Secciones y artículos */
-section, article {
+section,
+article {
     margin-bottom: 30px;
 }
 
 article {
     padding: 20px;
     background-color: var(--fondo);
-    border-radius: 15px;
     border: 1px solid var(--borde);
-}
-
-/* Párrafos */
-p {
-    margin-bottom: 15px;
-}
-
-/* Imágenes */
-img {
-    max-width: 100%;
-    height: auto;
     border-radius: 15px;
 }
 
-/* Enlaces */
+
+/* ========================================
+   ENLACES Y BOTONES
+======================================== */
+
 a {
     color: #8D75B5;
 }
@@ -120,7 +145,6 @@ a:hover {
     color: var(--rosa-malva);
 }
 
-/* Botones */
 button {
     background-color: var(--rosa-malva);
     color: var(--blanco);
@@ -137,75 +161,28 @@ button:hover {
     background-color: #A8758C;
 }
 
-/* Tablas */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 20px 0;
+
+/* ========================================
+   IMÁGENES
+======================================== */
+
+.foto-perfil {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%;
 }
 
-th {
-    background-color: var(--rosa);
-    color: var(--texto);
-}
 
-th, td {
-    padding: 12px;
-    border: 1px solid var(--borde);
-    text-align: left;
-}
+/* ========================================
+   FORMACIÓN ADICIONAL
+======================================== */
 
-/* Listas */
-ul, ol {
-    padding-left: 25px;
-    margin-bottom: 15px;
-}
-
-/* Formularios */
-input, textarea {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid var(--borde);
-    border-radius: 10px;
-    font-family: "Inter", sans-serif;
-}
-
-input:focus, textarea:focus {
-    outline: 2px solid var(--lila);
-    border-color: var(--lila);
-}
-
-/* Pie de página */
-footer {
-    max-width: 960px;
-    margin: 25px auto 0;
-    padding: 20px;
+.formacion-encabezado {
     text-align: center;
-    color: var(--texto);
-    background-color: var(--rosa);
-    border-radius: 15px;
 }
-
-/* Adaptación para celulares */
-@media (max-width: 600px) {
-    body {
-        padding: 10px;
-    }
-
-    header, main {
-        padding: 20px;
-    }
-
-    nav {
-        gap: 12px;
-    }
-
-    h1 {
-        font-size: 1.6rem;
-    }
-}
-
 
 .certificaciones {
     display: grid;
@@ -214,10 +191,11 @@ footer {
 }
 
 .certificado {
-    background: white;
-    border: 1px solid #f0dce3;
-    border-radius: 12px;
     padding: 15px;
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    text-align: center;
 }
 
 .certificado img {
@@ -227,7 +205,7 @@ footer {
 }
 
 .certificado h2 {
-    color: #9d8189;
+    color: #9D8189;
     font-size: 16px;
 }
 
@@ -237,21 +215,14 @@ footer {
 }
 
 .certificado span {
-    color: #9d8189;
+    color: #9D8189;
     font-size: 13px;
 }
 
 
-.formacion-encabezado {
-    text-align: center;
-}
-
-.certificado {
-    text-align: center;
-}
-
-
-/* PROYECTOS */
+/* ========================================
+   PROYECTOS
+======================================== */
 
 .proyectos {
     width: 90%;
@@ -265,15 +236,13 @@ footer {
 }
 
 .proyectos-encabezado h1 {
-    color: #9d8189;
+    color: #9D8189;
 }
 
 .proyectos-encabezado p {
     color: #666;
     line-height: 1.6;
 }
-
-/* Tarjetas */
 
 .proyectos-contenedor {
     display: grid;
@@ -282,10 +251,10 @@ footer {
 }
 
 .proyecto {
-    background: white;
-    border: 1px solid #f0dce3;
-    border-radius: 12px;
     padding: 15px;
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
     text-align: center;
 }
 
@@ -296,8 +265,18 @@ footer {
     border-radius: 8px;
 }
 
+/* Imagen del segundo proyecto */
+
+.proyecto:nth-child(2) img {
+    width: 75%;
+    height: 130px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
 .proyecto h2 {
-    color: #9d8189;
+    color: #9D8189;
     font-size: 18px;
 }
 
@@ -307,14 +286,7 @@ footer {
     line-height: 1.5;
 }
 
-/* Celulares */
-
-@media (max-width: 600px) {
-    .proyectos-contenedor {
-        grid-template-columns: 1fr;
-    }
-}
-
+/* Imágenes dentro de la sección de proyectos */
 
 #proyectos article img {
     width: 60%;
@@ -324,3 +296,207 @@ footer {
     border-radius: 10px;
 }
 
+
+/* ========================================
+   CONTENIDO MULTIMEDIA
+======================================== */
+
+.video video {
+    width: 90%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    background-color: var(--texto);
+}
+
+
+/* ========================================
+   CONTACTO
+======================================== */
+
+#contacto {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #FFF0F5;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contacto h2 {
+    text-align: center;
+    color: #9D8189;
+    margin-bottom: 15px;
+}
+
+.texto-contacto {
+    text-align: center;
+    color: #6D5961;
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-contacto label {
+    font-weight: 600;
+    color: #6D5961;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DDC1CA;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: var(--blanco);
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    outline: none;
+    border-color: #9D8189;
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+}
+
+.formulario-contacto button {
+    background-color: #9D8189;
+    color: var(--blanco);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formulario-contacto button:hover {
+    background-color: #80656E;
+}
+
+
+/* ========================================
+   TABLAS Y LISTAS
+======================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: var(--rosa);
+    color: var(--texto);
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid var(--borde);
+    text-align: left;
+}
+
+ul,
+ol {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   FORMULARIOS GENERALES
+======================================== */
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--lila);
+    border-color: var(--lila);
+}
+
+
+/* ========================================
+   PIE DE PÁGINA
+======================================== */
+
+footer {
+    max-width: 960px;
+    margin: 25px auto 0;
+    padding: 20px;
+    text-align: center;
+    color: #6D5961;
+    background-color: var(--rosa);
+    border-radius: 15px;
+}
+
+
+/* ========================================
+   ADAPTACIÓN A TABLETAS
+======================================== */
+
+@media (max-width: 800px) {
+    .certificaciones,
+    .proyectos-contenedor {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ========================================
+   ADAPTACIÓN A CELULARES
+======================================== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header,
+    main {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .certificaciones,
+    .proyectos-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .proyectos {
+        width: 100%;
+    }
+
+    #contacto {
+        padding: 20px;
+    }
+}
